@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acta de conformidad y entrega — Firvantech</title>
+<meta name="description" content="Acta de conformidad y entrega de equipo de Firvantech: datos del cliente y del equipo, trabajo realizado, pruebas, garantía y firma.">
+<meta name="theme-color" content="#f3f0e8">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<div class="doc-toolbar no-print">
+  <a class="doc-btn" href="index.html">Volver al sitio</a>
+  <div>
+    <span>Acta de conformidad · FT-AC-01</span>
+    <button class="doc-btn primary" type="button" onclick="window.print()">Imprimir / Guardar PDF</button>
+  </div>
+</div>
+
+<main class="doc">
+
+  <!-- ================= PÁGINA 1 ================= -->
+  <article class="doc-page">
+    <header class="doc-head">
+      <a class="doc-brand" href="index.html">
+        <span class="doc-mark" aria-hidden="true">F<span class="led"></span></span>
+        <span>
+          <span class="doc-brand-name">FIRVAN<span>TECH</span></span>
+          <span class="doc-brand-tag">PC · Notebook · A domicilio</span>
+        </span>
+      </a>
+      <div class="doc-meta">
+        <span><strong>Documento</strong> FT-AC-01</span>
+        <span><strong>Versión</strong> 1.0 · diciembre 2026</span>
+        <span><strong>Página</strong> 1 de 3</span>
+      </div>
+    </header>
+
+    <div class="doc-title" style="padding:6mm 0 4mm">
+      <div class="doc-kicker">Documento de servicio</div>
+      <h1 style="font-size:24pt">Acta de conformidad<br>y entrega de equipo.</h1>
+      <p class="doc-lede">Deja constancia del estado del equipo al ingreso, del trabajo realizado, de las pruebas efectuadas y de la conformidad del cliente al recibirlo. <strong>Se firma por duplicado:</strong> una copia para el cliente y otra para Firvantech.</p>
+    </div>
+
+    <section class="doc-section">
+      <h2><span class="num">01</span> Datos del cliente</h2>
+      <div class="form-grid">
+        <div class="form-cell">
+          <label class="lbl" for="cliente-nombre">Nombre y apellido</label>
+          <input id="cliente-nombre" name="cliente-nombre" type="text" autocomplete="name">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="cliente-dni">DNI / CUIT</label>
+          <input id="cliente-dni" name="cliente-dni" type="text" inputmode="numeric">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="cliente-tel">Teléfono</label>
+          <input id="cliente-tel" name="cliente-tel" type="tel" autocomplete="tel">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="cliente-email">Email</label>
+          <input id="cliente-email" name="cliente-email" type="email" autocomplete="email">
+        </div>
+        <div class="form-cell full">
+          <label class="lbl" for="cliente-domicilio">Domicilio de servicio</label>
+          <input id="cliente-domicilio" name="cliente-domicilio" type="text" autocomplete="street-address">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="cliente-localidad">Localidad / CP</label>
+          <input id="cliente-localidad" name="cliente-localidad" type="text">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="cliente-visita">Fecha de la visita</label>
+          <input id="cliente-visita" name="cliente-visita" type="text" placeholder="DD / MM / AAAA">
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <h2><span class="num">02</span> Datos del equipo <span class="hint">Completar al ingreso</span></h2>
+      <div class="form-grid">
+        <div class="form-cell">
+          <label class="lbl" for="equipo-tipo">Tipo de equipo</label>
+          <input id="equipo-tipo" name="equipo-tipo" type="text" placeholder="Notebook / PC / All-in-one">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="equipo-marca">Marca</label>
+          <input id="equipo-marca" name="equipo-marca" type="text">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="equipo-modelo">Modelo</label>
+          <input id="equipo-modelo" name="equipo-modelo" type="text">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="equipo-serie">N.º de serie</label>
+          <input id="equipo-serie" name="equipo-serie" type="text">
+        </div>
+      </div>
+
+      <div class="sub-label">Accesorios entregados</div>
+      <div class="check-grid">
+        <label class="check-item"><input type="checkbox" name="acc-cargador"> Cargador / fuente</label>
+        <label class="check-item"><input type="checkbox" name="acc-bateria"> Batería</label>
+        <label class="check-item"><input type="checkbox" name="acc-mouse"> Mouse</label>
+        <label class="check-item"><input type="checkbox" name="acc-funda"> Funda / mochila</label>
+        <label class="check-item"><input type="checkbox" name="acc-cable"> Cable / adaptador</label>
+        <label class="check-item"><input type="checkbox" name="acc-otro"> Otro: ____________________</label>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-cell full">
+          <label class="lbl" for="equipo-estado">Estado estético al ingreso</label>
+          <textarea id="equipo-estado" name="equipo-estado" rows="2" placeholder="Rayas, golpes, faltantes, bisagras, pantalla, teclado, etc."></textarea>
+        </div>
+        <div class="form-cell full">
+          <label class="lbl" for="equipo-obs">Observaciones del equipo</label>
+          <textarea id="equipo-obs" name="equipo-obs" rows="2" placeholder="Falla informada por el cliente, accesorios faltantes, intervenciones previas."></textarea>
+        </div>
+      </div>
+      <p class="inline-note"><b>Ingreso.</b> El estado descripto en esta página se completa antes de intervenir el equipo. Si el cliente no está presente al recibirlo, se deja constancia de lo observado y se le informa antes de comenzar.</p>
+    </section>
+
+    <footer class="doc-foot">
+      <span><span class="strong">FIRVANTECH</span> · Servicio técnico a domicilio · 11 6366-7864 · hola@firvantech.com.ar</span>
+      <span class="page">FT-AC-01 · 1 / 3</span>
+    </footer>
+  </article>
+
+  <!-- ================= PÁGINA 2 ================= -->
+  <article class="doc-page">
+    <header class="doc-head">
+      <a class="doc-brand" href="index.html">
+        <span class="doc-mark" aria-hidden="true">F<span class="led"></span></span>
+        <span>
+          <span class="doc-brand-name">FIRVAN<span>TECH</span></span>
+          <span class="doc-brand-tag">PC · Notebook · A domicilio</span>
+        </span>
+      </a>
+      <div class="doc-meta">
+        <span><strong>Acta de conformidad</strong> y entrega</span>
+        <span><strong>Cliente</strong> ____________________________</span>
+        <span><strong>Página</strong> 2 de 3</span>
+      </div>
+    </header>
+
+    <div class="doc-title" style="padding:6mm 0 4mm">
+      <div class="doc-kicker">Trabajo y pruebas</div>
+      <h1 style="font-size:22pt">Lo que se hizo,<br>lo que se probó.</h1>
+      <p class="doc-lede">Detalle del trabajo aprobado y de las pruebas realizadas antes de la entrega. El alcance es el que figura en el presupuesto; cualquier tarea adicional se consulta y se aprueba antes de realizarla.</p>
+    </div>
+
+    <section class="doc-section">
+      <h2><span class="num">03</span> Trabajo realizado <span class="hint">Técnico: Firvantech</span></h2>
+      <div class="form-grid">
+        <div class="form-cell">
+          <label class="lbl" for="trabajo-ingreso">Fecha de ingreso</label>
+          <input id="trabajo-ingreso" name="trabajo-ingreso" type="text" placeholder="DD / MM / AAAA">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="trabajo-entrega">Fecha de entrega</label>
+          <input id="trabajo-entrega" name="trabajo-entrega" type="text" placeholder="DD / MM / AAAA">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="trabajo-presupuesto">Presupuesto aprobado ($)</label>
+          <input id="trabajo-presupuesto" name="trabajo-presupuesto" type="text" inputmode="numeric">
+        </div>
+        <div class="form-cell">
+          <label class="lbl" for="trabajo-presupuesto-n">N.º de presupuesto</label>
+          <input id="trabajo-presupuesto-n" name="trabajo-presupuesto-n" type="text">
+        </div>
+        <div class="form-cell full">
+          <label class="lbl" for="trabajo-detalle">Detalle del trabajo</label>
+          <textarea id="trabajo-detalle" name="trabajo-detalle" rows="3" placeholder="Diagnóstico, tareas realizadas, pruebas y resultado."></textarea>
+        </div>
+        <div class="form-cell full">
+          <label class="lbl" for="trabajo-repuestos">Repuestos instalados / componentes</label>
+          <textarea id="trabajo-repuestos" name="trabajo-repuestos" rows="2" placeholder="Modelo, capacidad y garantía del proveedor. Si no hubo, indicar “sin repuestos”."></textarea>
+        </div>
+      </div>
+      <p class="inline-note"><b>Alcance.</b> El trabajo detallado es el que fue aprobado por el cliente. Los repuestos pueden tener plazos propios de disponibilidad y quedan sujetos a la garantía del proveedor.</p>
+    </section>
+
+    <section class="doc-section">
+      <h2><span class="num">04</span> Pruebas de funcionamiento <span class="hint">Marcar lo verificado</span></h2>
+      <div class="check-grid">
+        <label class="check-item"><input type="checkbox" name="test-encendido"> Enciende y arranca</label>
+        <label class="check-item"><input type="checkbox" name="test-so"> Sistema operativo estable</label>
+        <label class="check-item"><input type="checkbox" name="test-pantalla"> Pantalla / imagen</label>
+        <label class="check-item"><input type="checkbox" name="test-teclado"> Teclado y touchpad</label>
+        <label class="check-item"><input type="checkbox" name="test-puertos"> Puertos USB / HDMI</label>
+        <label class="check-item"><input type="checkbox" name="test-wifi"> WiFi y red</label>
+        <label class="check-item"><input type="checkbox" name="test-audio"> Audio y parlantes</label>
+        <label class="check-item"><input type="checkbox" name="test-camara"> Cámara y micrófono</label>
+        <label class="check-item"><input type="checkbox" name="test-bateria"> Batería y cargador</label>
+        <label class="check-item"><input type="checkbox" name="test-temp"> Temperaturas normales</label>
+        <label class="check-item"><input type="checkbox" name="test-datos"> Respaldo / datos verificados</label>
+        <label class="check-item"><input type="checkbox" name="test-programas"> Programas solicitados</label>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-cell full">
+          <label class="lbl" for="pruebas-obs">Observaciones de las pruebas</label>
+          <textarea id="pruebas-obs" name="pruebas-obs" rows="2" placeholder="Cualquier detalle que el cliente deba conocer: limitaciones, piezas pendientes, recomendaciones de uso."></textarea>
+        </div>
+      </div>
+    </section>
+
+    <footer class="doc-foot">
+      <span><span class="strong">FIRVANTECH</span> · Servicio técnico a domicilio · 11 6366-7864 · hola@firvantech.com.ar</span>
+      <span class="page">FT-AC-01 · 2 / 3</span>
+    </footer>
+  </article>
+
+  <!-- ================= PÁGINA 3 ================= -->
+  <article class="doc-page">
+    <header class="doc-head">
+      <a class="doc-brand" href="index.html">
+        <span class="doc-mark" aria-hidden="true">F<span class="led"></span></span>
+        <span>
+          <span class="doc-brand-name">FIRVAN<span>TECH</span></span>
+          <span class="doc-brand-tag">PC · Notebook · A domicilio</span>
+        </span>
+      </a>
+      <div class="doc-meta">
+        <span><strong>Acta de conformidad</strong> y entrega</span>
+        <span><strong>Cliente</strong> ____________________________</span>
+        <span><strong>Página</strong> 3 de 3</span>
+      </div>
+    </header>
+
+    <div class="doc-title" style="padding:5mm 0 3mm">
+      <div class="doc-kicker">Cierre del servicio</div>
+      <h1 style="font-size:21pt">Garantía, conformidad<br>y firmas.</h1>
+      <p class="doc-lede">El equipo se entrega después de las pruebas de la página anterior. La firma del cliente confirma que recibió el equipo en las condiciones descriptas y que el trabajo fue explicado.</p>
+    </div>
+
+    <section class="doc-section">
+      <h2><span class="num">05</span> Condiciones de la garantía</h2>
+      <ul class="legal-list">
+        <li><b>Plazo y alcance.</b> 30 días corridos de garantía escrita sobre la mano de obra del trabajo detallado en la página 2, contados desde la fecha de entrega. No cubre fallas distintas ni trabajos no realizados.</li>
+        <li><b>Exclusiones.</b> No cubre daños por golpes, caídas, líquidos, humedad, sobretensión, mal uso, intervención de terceros, software instalado por el cliente, consumibles ni desgaste normal.</li>
+        <li><b>Repuestos.</b> Los repuestos instalados quedan sujetos a la garantía del proveedor. Firvantech gestiona el reclamo dentro de ese plazo, con la documentación disponible.</li>
+        <li><b>Datos y respaldo.</b> El respaldo de la información es responsabilidad del cliente, salvo que se haya contratado como parte del servicio. En recuperación de datos no se garantiza la totalidad de los archivos.</li>
+        <li><b>Cómo hacer valer la garantía.</b> Presentá esta acta o el comprobante del trabajo y describí el síntoma. El equipo se revisa para determinar si la falla está cubierta. La reparación en garantía no extiende el plazo original.</li>
+        <li><b>Uso del equipo.</b> El cliente se compromete a usar el equipo según las indicaciones recibidas y a no abrirlo ni modificarlo durante el plazo de garantía.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2><span class="num">06</span> Conformidad del cliente</h2>
+      <div class="conformity">
+        <p><strong>Declaración.</strong> Recibí el equipo identificado en este acta, en las condiciones descriptas, y verifiqué su funcionamiento junto con el técnico. El trabajo detallado en la página 2 fue realizado y explicado. Recibí una copia de esta acta y de las condiciones de garantía. Acepto que los datos personales se usen para la prestación del servicio, la garantía y el contacto, conforme a la <a href="legales.html">política de privacidad</a>.</p>
+        <label class="accept"><input type="checkbox" name="conforme"> Recibí conforme el equipo y el trabajo realizado</label>
+        <div class="form-grid" style="margin-top:4mm">
+          <div class="form-cell full">
+            <label class="lbl" for="cliente-observaciones">Observaciones del cliente (opcional)</label>
+            <textarea id="cliente-observaciones" name="cliente-observaciones" rows="2" placeholder="Dejar constancia de cualquier detalle acordado."></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="signatures">
+      <div class="signature">
+        <div class="role">Firma del cliente</div>
+        <div class="name">Aclaración: ________________________________</div>
+        <div class="meta">DNI: __________________ · Fecha: ____ / ____ / ________</div>
+      </div>
+      <div class="signature">
+        <div class="role">Por Firvantech</div>
+        <div class="name">Aclaración: ________________________________</div>
+        <div class="meta">Firma y sello · Fecha: ____ / ____ / ________</div>
+      </div>
+    </div>
+
+    <p class="inline-note" style="margin-top:4mm"><b>Documento.</b> El acta se firma por duplicado. La firma del cliente no implica renuncia a los derechos que le correspondan por ley.</p>
+
+    <footer class="doc-foot">
+      <span><span class="strong">FIRVANTECH</span> · Servicio técnico a domicilio · 11 6366-7864 · hola@firvantech.com.ar</span>
+      <span class="page">FT-AC-01 · 3 / 3</span>
+    </footer>
+  </article>
+
+</main>
+
+</body>
+</html>
